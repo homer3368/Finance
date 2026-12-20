@@ -4,7 +4,7 @@ import android.graphics.Bitmap
 import com.google.mlkit.vision.common.InputImage
 import com.google.mlkit.vision.text.TextRecognition
 import com.google.mlkit.vision.text.latin.TextRecognizerOptions
-import kotlinx.coroutines.suspendCoroutine
+import kotlin.coroutines.suspendCoroutine
 import kotlin.coroutines.resume
 
 /**

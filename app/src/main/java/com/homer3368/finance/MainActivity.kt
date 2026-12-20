@@ -57,7 +57,7 @@ class MainActivity : AppCompatActivity() {
                 }
                 launch {
                     repo.transactions.collect { list ->
-                        adapter.submit(list)
+                        adapter.submitList(list)
                         binding.emptyView.visibility =
                             if (list.isEmpty()) View.VISIBLE else View.GONE
                     }

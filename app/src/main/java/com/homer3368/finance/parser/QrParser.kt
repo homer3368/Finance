@@ -68,7 +68,7 @@ object QrParser {
 
     private fun parseMoney(s: String): Long? {
         return try {
-            round(s.replace(',', '.').trim().toDouble() * 100)
+            round(s.replace(',', '.').trim().toDouble() * 100).toLong()
         } catch (e: Exception) {
             null
         }
