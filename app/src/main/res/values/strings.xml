@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Финансы</string>
+
+    <!-- Действия -->
+    <string name="action_add">Добавить</string>
+    <string name="action_add_manual">Вручную</string>
+    <string name="action_add_photo">По фото чека</string>
+    <string name="action_add_qr">По QR-коду</string>
+    <string name="action_analytics">Аналитика</string>
+    <string name="action_backup">Резервная копия</string>
+    <string name="action_export_csv">Экспорт CSV</string>
+    <string name="action_edit">Редактировать</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_confirm">Подтвердить</string>
+    <string name="action_add_item">Добавить позицию</string>
+    <string name="action_remove">Удалить</string>
+
+    <!-- Форма -->
+    <string name="title_add_transaction">Новая операция</string>
+    <string name="title_edit_transaction">Редактирование</string>
+    <string name="label_amount">Сумма</string>
+    <string name="label_date">Дата</string>
+    <string name="label_merchant">Магазин</string>
+    <string name="label_category">Категория</string>
+    <string name="label_account">Счёт</string>
+    <string name="label_comment">Комментарий</string>
+    <string name="label_items">Позиции чека</string>
+    <string name="label_source">Источник</string>
+    <string name="label_qty">Кол-во</string>
+    <string name="label_price">Цена</string>
+    <string name="hint_amount">0,00</string>
+    <string name="hint_merchant">Название магазина</string>
+    <string name="hint_comment">Комментарий (необязательно)</string>
+    <string name="hint_item_name">Название товара</string>
+
+    <!-- Источники -->
+    <string name="source_manual">Вручную</string>
+    <string name="source_photo">Фото чека</string>
+    <string name="source_qr">QR-код</string>
+    <string name="source_scan">Скан/PDF</string>
+    <string name="source_email">Почта</string>
+
+    <!-- Список -->
+    <string name="empty_transactions">Пока нет операций.\nДобавьте расход по кнопке «+».</string>
+
+    <!-- Детали -->
+    <string name="title_detail">Операция</string>
+    <string name="receipt_preview">Чек</string>
+    <string name="no_items">Позиции не распознаны</string>
+
+    <!-- Аналитика -->
+    <string name="title_analytics">Аналитика</string>
+    <string name="analytics_by_category">По категориям</string>
+    <string name="analytics_by_month">По месяцам</string>
+    <string name="analytics_no_data">Недостаточно данных</string>
+
+    <!-- Резервная копия -->
+    <string name="title_backup">Резервная копия</string>
+    <string name="backup_export_full">Экспорт всей истории (ZIP)</string>
+    <string name="backup_export_light">Экспорт без фото (ZIP)</string>
+    <string name="backup_import">Импорт из архива (ZIP)</string>
+    <string name="backup_export_csv">Экспорт CSV</string>
+    <string name="backup_hint">Архив содержит все транзакции, чеки, позиции и вложения. Перенесите его на другое устройство и выберите «Импорт».</string>
+    <string name="backup_exported">Архив сохранён</string>
+    <string name="backup_imported">Импорт завершён</string>
+    <string name="backup_before_import">Перед импортом рекомендуем сделать резервную копию текущих данных.</string>
+    <string name="import_mode_replace">Заменить всё</string>
+    <string name="import_mode_merge">Объединить</string>
+
+    <!-- Прочее -->
+    <string name="ocr_processing">Распознаю чек…</string>
+    <string name="ocr_failed">Не удалось распознать чек. Заполните поля вручную.</string>
+    <string name="confirm_delete_title">Удалить операцию?</string>
+    <string name="confirm_delete_message">Операция и её позиции будут удалены безвозвратно.</string>
+    <string name="total">Итого</string>
+    <string name="unknown_merchant">Неизвестный магазин</string>
+    <string name="error_amount">Введите корректную сумму</string>
+    <string name="item_edit_title">Позиция</string>
+</resources>
