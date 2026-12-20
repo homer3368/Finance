@@ -23,7 +23,7 @@ import java.util.zip.ZipOutputStream
 
 /**
  * Экспорт/импорт всей истории в открытый ZIP-контейнер (раздел 8 ТЗ):
- * manifest.json + data/*.jsonl + attachments/ + checksums.sha256.
+ * manifest.json + data (JSONL) + attachments/ + checksums.sha256.
  * Импорт идемпотентен: повторный импорт того же архива не создаёт дублей.
  */
 class BackupManager(
